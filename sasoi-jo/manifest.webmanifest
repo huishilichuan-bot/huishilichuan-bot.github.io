@@ -1,0 +1,14 @@
+{
+  "name": "さそいじょう",
+  "short_name": "さそいじょう",
+  "start_url": "/sasoi-jo/",
+  "scope": "/sasoi-jo/",
+  "display": "standalone",
+  "background_color": "#0B0A16",
+  "theme_color": "#0B0A16",
+  "lang": "ja",
+  "icons": [
+    { "src": "/sasoi-jo/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/sasoi-jo/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
